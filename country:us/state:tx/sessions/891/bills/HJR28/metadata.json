@@ -1,0 +1,97 @@
+{
+  "legislative_session": "891",
+  "identifier": "HJR 28",
+  "title": "Proposing a constitutional amendment establishing the Independent Citizen Redistricting Commission to redistrict the Texas Legislature, Texas congressional districts, and State Board of Education districts and revising procedures for redistricting.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "joint resolution"
+  ],
+  "subject": [
+    "ATTORNEY GENERAL (V2811)",
+    "AUDITOR, STATE (V4364)",
+    "Courts--General (I0160)",
+    "EDUCATION, STATE BOARD OF (V0086)",
+    "Governor (I0375)",
+    "INDEPENDENT REDISTRICTING COMMISSION (VK9GG)",
+    "LEGISLATIVE REDISTRICTING BOARD (V0033)",
+    "Legislature (I0520)",
+    "Open Meetings (I0546)",
+    "Redistricting (I0645)",
+    "Resolutions--Constitutional Amendments (I0661)",
+    "SECRETARY OF STATE (V0042)",
+    "SUPREME COURT (V0311)",
+    "State Agencies, Boards & Commissions--Newly Proposed (I0773)",
+    "State Finances--Appropriations (I0746)"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-tx-891-hjr28"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Filed",
+      "date": "2025-07-29",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "filing"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T18:30:23Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Talarico",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Talarico\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Introduced",
+      "links": [
+        {
+          "url": "http://capitol.texas.gov/tlodocs/891/billtext/html/HJ00028I.HTM",
+          "media_type": "text/html"
+        },
+        {
+          "url": "http://capitol.texas.gov/tlodocs/891/billtext/pdf/HJ00028I.PDF",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "ftp://ftp.legis.state.tx.us/bills/891/billhistory/house_joint_resolutions/HJR00001_HJR00099/HJR 28.xml",
+      "note": ""
+    },
+    {
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=891&Bill=HJR28",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:tx/government",
+    "name": "Texas",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:tx"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T18:30:23Z"
+  }
+}
