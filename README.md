@@ -17,15 +17,16 @@ is locked read-only.
 | Every jurisdiction and repo | [catalog.json](https://chihacknight.github.io/govbot/catalog.json) · [llms.txt](https://chihacknight.github.io/govbot/llms.txt) |
 | Where this copy came from | [PROVENANCE.md](PROVENANCE.md) |
 
+## Known gaps
+- No bill text: this copy was rebuilt from the raw scrape history, which holds no bill text, and text was never extracted for it. Where a bill lists `versions` in its `metadata.json`, they link to the official text.
+- No roll-call votes. OpenStates holds none for this session either (its bulk export has none).
+- Actions before 2026-06-27 carry 2026-06-27 as `first_seen`, not the date they happened: that is when Govbot's record of this session starts.
+- Bills OpenStates lists that no Govbot scrape collected: SR 93 ("Memorializing the lives lost during the 2025 Texas floods", received 2025-08-13).
+
 ## Layout
 `country:us/state:tx/sessions/891/bills/{bill id}/`
 - `metadata.json`: the bill (title, sponsors, actions, versions, sources)
 - `action_logs.jsonl`: one line per action. `first_seen` is the date of the first scrape that had it.
-
-## Known gaps
-- No roll-call votes. OpenStates holds none for this session either (its bulk export has none).
-- Actions before 2026-06-27 carry 2026-06-27 as `first_seen`, not the date they happened: that is when Govbot's record of this session starts.
-- Bills OpenStates lists that no Govbot scrape collected: SR 93 ("Memorializing the lives lost during the 2025 Texas floods", received 2025-08-13).
 
 ## Licence
 Data: CC BY 4.0. Credit "Govbot (Chi Hack Night)".
